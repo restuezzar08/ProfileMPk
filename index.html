@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Website Resmi Majelis Perwakilan Kelas (MPK) SMKN 1 Purwokerto — Menampung Aspirasi, Mengawasi Kinerja OSIS, dan Membangun Sinergi Siswa." />
+  <title>MPK SMKN 1 Purwokerto — Majelis Perwakilan Kelas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#home" class="brand" aria-label="Beranda MPK SMKN 1 Purwokerto">
+        <div class="brand-badge">MPK</div>
+        <div class="brand-text">
+          <span class="brand-title">MPK SMKN 1 Purwokerto</span>
+          <span class="brand-subtitle">Majelis Perwakilan Kelas</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Navigasi Utama">
+        <a href="#home" class="nav-link active">Beranda</a>
+        <a href="#tentang" class="nav-link">Tentang</a>
+        <a href="#struktur" class="nav-link">Struktur</a>
+        <a href="#anggota" class="nav-link">Anggota</a>
+        <a href="#proker" class="nav-link">Proker</a>
+        <a href="#kalender" class="nav-link">Kalender</a>
+        <a href="#berita" class="nav-link">Berita</a>
+        <a href="#galeri" class="nav-link">Galeri</a>
+        <a href="#aspirasi" class="nav-link">Aspirasi</a>
+        <a href="#oprec" class="nav-link">Oprec</a>
+        <a href="#kontak" class="nav-link">Kontak</a>
+      </nav>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu navigasi" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. Home / Hero -->
+    <section id="home" class="hero">
+      <div class="hero-bg-pattern" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="hero-pill">
+            <i data-lucide="shield-check"></i>
+            Legislatif Siswa SMKN 1 Purwokerto
+          </span>
+          <h1 class="hero-title">
+            Suara Siswa, <span class="text-accent">Sinergi Nyata</span> untuk SMKN 1 Purwokerto
+          </h1>
+          <p class="hero-desc">
+            Majelis Perwakilan Kelas (MPK) adalah Badan Legislatif siswa tertinggi di SMK Negeri 1 Purwokerto yang didirikan sejak 20 Juli 2015, berperan menampung aspirasi siswa, mengawasi organisasi/ekstrakurikuler, serta menjembatani komunikasi dengan pihak sekolah.
+          </p>
+          <div class="hero-actions">
+            <a href="#aspirasi" class="btn btn-primary">
+              <i data-lucide="message-square-plus"></i>
+              Sampaikan Aspirasi
+            </a>
+            <a href="#tentang" class="btn btn-outline">
+              <i data-lucide="info"></i>
+              Kenali MPK
+            </a>
+          </div>
+          <div class="hero-stats" id="heroStats"></div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-card">
+            <div class="hero-card-header">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+              <span class="hero-card-label">Fungsi Utama MPK</span>
+            </div>
+            <ul class="hero-pillars">
+              <li>
+                <div class="pillar-icon"><i data-lucide="megaphone"></i></div>
+                <div>
+                  <strong>Aspirasi</strong>
+                  <p>Menjembatani suara dan kebutuhan seluruh siswa kepada pihak sekolah &amp; OSIS.</p>
+                </div>
+              </li>
+              <li>
+                <div class="pillar-icon"><i data-lucide="eye"></i></div>
+                <div>
+                  <strong>Pengawasan</strong>
+                  <p>Mengevaluasi dan mengawal pelaksanaan program kerja OSIS agar tepat sasaran.</p>
+                </div>
+              </li>
+              <li>
+                <div class="pillar-icon"><i data-lucide="scale"></i></div>
+                <div>
+                  <strong>Legislasi</strong>
+                  <p>Merumuskan AD/ART serta peraturan organisasi siswa yang adil dan akuntabel.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Tentang -->
+    <section id="tentang" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Profil Organisasi</span>
+          <h2 class="section-title">Tentang MPK SMKN 1 Purwokerto</h2>
+          <p class="section-subtitle">
+            Mengenal peran, visi, misi, dan tanggung jawab Majelis Perwakilan Kelas sebagai mitra strategis OSIS dan sekolah.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-card">
+            <div class="card-icon"><i data-lucide="compass"></i></div>
+            <h3>Visi</h3>
+            <p id="visiText"></p>
+          </div>
+          <div class="card about-card">
+            <div class="card-icon"><i data-lucide="target"></i></div>
+            <h3>Misi</h3>
+            <ul class="check-list" id="misiList"></ul>
+          </div>
+        </div>
+
+        <div class="duties-grid" id="tugasList"></div>
+
+        <div class="about-grid" style="margin-top: 1.5rem;">
+          <div class="card about-card">
+            <div class="card-icon"><i data-lucide="award"></i></div>
+            <h3>Pelindung &amp; Pembina</h3>
+            <ul class="check-list" id="pembinaList"></ul>
+          </div>
+          <div class="card about-card">
+            <div class="card-icon"><i data-lucide="book-open"></i></div>
+            <h3>Dasar Hukum MPK</h3>
+            <ul class="check-list" id="dasarHukumList"></ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Struktur Organisasi -->
+    <section id="struktur" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Tata Kelola</span>
+          <h2 class="section-title">Struktur Organisasi</h2>
+          <p class="section-subtitle">
+            Pembagian badan pengurus harian dan komisi kerja untuk menjalankan fungsi legislasi, pengawasan, dan aspirasi.
+          </p>
+        </div>
+        <div class="struktur-grid" id="strukturGrid"></div>
+      </div>
+    </section>
+
+    <!-- 4. Anggota -->
+    <section id="anggota" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow" id="anggotaEyebrow">Pengurus Aktif</span>
+          <h2 class="section-title" id="anggotaTitle">Daftar Anggota MPK</h2>
+          <p class="section-subtitle" id="anggotaSubtitle">
+            Perwakilan siswa yang bertugas di Badan Pengurus Harian dan Komisi MPK SMKN 1 Purwokerto.
+          </p>
+        </div>
+
+        <div class="archive-switcher" role="tablist" aria-label="Pilih Status Kepengurusan">
+          <button class="archive-tab active" id="tabPengurusAktif" type="button" role="tab" aria-selected="true">
+            <i data-lucide="users"></i>
+            Pengurus Aktif
+          </button>
+          <button class="archive-tab" id="tabPengurusLama" type="button" role="tab" aria-selected="false">
+            <i data-lucide="history"></i>
+            Pengurus Lama (Arsip Masa Bakti)
+          </button>
+        </div>
+
+        <div class="masa-bakti-bar" id="masaBaktiBar" hidden>
+          <span class="masa-bakti-label">Masa Bakti:</span>
+          <div class="filter-pills" id="masaBaktiPills" role="tablist" aria-label="Pilih Masa Bakti"></div>
+        </div>
+
+        <div class="toolbar">
+          <div class="filter-pills" id="anggotaFilters" role="tablist" aria-label="Filter Komisi Anggota"></div>
+          <div class="search-box">
+            <i data-lucide="search"></i>
+            <input type="search" id="anggotaSearch" placeholder="Cari nama, jabatan, atau kelas..." aria-label="Cari anggota" />
+          </div>
+        </div>
+
+        <div class="anggota-grid" id="anggotaGrid"></div>
+      </div>
+    </section>
+
+    <!-- 5. Program Kerja -->
+    <section id="proker" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Agenda Strategis</span>
+          <h2 class="section-title">Program Kerja</h2>
+          <p class="section-subtitle">
+            Rangkaian program kerja utama MPK SMKN 1 Purwokerto beserta status pelaksanaannya.
+          </p>
+        </div>
+
+        <div class="toolbar">
+          <div class="filter-pills" id="prokerFilters" role="tablist" aria-label="Filter Status Program Kerja"></div>
+        </div>
+
+        <div class="proker-grid" id="prokerGrid"></div>
+      </div>
+    </section>
+
+    <!-- 6. Kalender Kegiatan -->
+    <section id="kalender" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Jadwal &amp; Linimasa</span>
+          <h2 class="section-title">Kalender Kegiatan</h2>
+          <p class="section-subtitle">
+            Agenda rapat, sidang pleno, forum aspirasi, dan kegiatan pengawasan sepanjang tahun ajaran.
+          </p>
+        </div>
+
+        <div class="timeline" id="kalenderList"></div>
+      </div>
+    </section>
+
+    <!-- 7. Berita -->
+    <section id="berita" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Kabar Terkini</span>
+          <h2 class="section-title">Berita &amp; Pengumuman</h2>
+          <p class="section-subtitle">
+            Liputan kegiatan, hasil sidang, dan informasi resmi dari MPK SMKN 1 Purwokerto.
+          </p>
+        </div>
+
+        <div class="berita-grid" id="beritaGrid"></div>
+      </div>
+    </section>
+
+    <!-- 8. Galeri -->
+    <section id="galeri" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Dokumentasi</span>
+          <h2 class="section-title">Galeri Foto &amp; Video</h2>
+          <p class="section-subtitle">
+            Momen kebersamaan, rapat kerja, dan pelaksanaan program MPK SMKN 1 Purwokerto.
+          </p>
+        </div>
+
+        <div class="toolbar">
+          <div class="filter-pills" id="galeriFilters" role="tablist" aria-label="Filter Galeri"></div>
+        </div>
+
+        <div class="galeri-grid" id="galeriGrid"></div>
+      </div>
+    </section>
+
+    <!-- 9. Aspirasi -->
+    <section id="aspirasi" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Layanan Siswa</span>
+          <h2 class="section-title">Kotak Aspirasi Siswa</h2>
+          <p class="section-subtitle">
+            Sampaikan kritik, saran, atau usulan untuk kemajuan sekolah dan kinerja OSIS. Setiap aspirasi tercatat dengan kode tiket.
+          </p>
+        </div>
+
+        <div class="aspirasi-layout">
+          <form class="card form-card" id="aspirasiForm">
+            <h3>Kirim Aspirasi Baru</h3>
+            <div class="form-group">
+              <label for="aspNama">Nama / Inisial</label>
+              <input type="text" id="aspNama" required placeholder="Contoh: Raka Pratama (atau Anonim)" />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="aspKelas">Kelas / Jurusan</label>
+                <input type="text" id="aspKelas" required placeholder="Contoh: XI PPLG 1" />
+              </div>
+              <div class="form-group">
+                <label for="aspKategori">Kategori</label>
+                <select id="aspKategori" required>
+                  <option value="Fasilitas Sekolah">Fasilitas Sekolah</option>
+                  <option value="Kinerja OSIS">Kinerja OSIS</option>
+                  <option value="Kegiatan Siswa">Kegiatan Siswa</option>
+                  <option value="Akademik &amp; Layanan">Akademik &amp; Layanan</option>
+                  <option value="Lainnya">Lainnya</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="aspIsi">Isi Aspirasi</label>
+              <textarea id="aspIsi" rows="4" required placeholder="Tuliskan aspirasi Anda secara jelas dan konstruktif..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i data-lucide="send"></i>
+              Kirim Aspirasi
+            </button>
+          </form>
+
+          <div class="card tickets-card">
+            <div class="tickets-header">
+              <h3>Daftar Tiket Aspirasi</h3>
+              <span class="badge" id="ticketCount">0 Tiket</span>
+            </div>
+            <div class="tickets-list" id="aspirasiList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10. Oprec -->
+    <section id="oprec" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Rekrutmen Terbuka</span>
+          <h2 class="section-title">Open Recruitment MPK</h2>
+          <p class="section-subtitle">
+            Bergabunglah menjadi bagian dari perwakilan siswa SMKN 1 Purwokerto yang berintegritas, kritis, dan solutif.
+          </p>
+        </div>
+
+        <div class="oprec-layout">
+          <div class="card oprec-info">
+            <h3>Persyaratan &amp; Tahapan</h3>
+            <ul class="check-list" id="oprecSyarat"></ul>
+            <div class="oprec-timeline" id="oprecTahapan"></div>
+          </div>
+
+          <form class="card form-card" id="oprecForm">
+            <h3>Formulir Pendaftaran Calon Anggota</h3>
+            <div class="form-group">
+              <label for="oprecNama">Nama Lengkap</label>
+              <input type="text" id="oprecNama" required placeholder="Nama lengkap sesuai absen" />
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="oprecKelas">Kelas &amp; Jurusan</label>
+                <input type="text" id="oprecKelas" required placeholder="Contoh: X AKL 2" />
+              </div>
+              <div class="form-group">
+                <label for="oprecWa">No. WhatsApp</label>
+                <input type="tel" id="oprecWa" required placeholder="08xxxxxxxxxx" />
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="oprecKomisi">Minat Komisi</label>
+              <select id="oprecKomisi" required>
+                <option value="Komisi A — Organisasi, Ekstrakurikuler &amp; RPK">Komisi A — Organisasi, Ekstrakurikuler &amp; RPK</option>
+                <option value="Komisi B — Aspirasi &amp; Evaluasi Siswa">Komisi B — Aspirasi &amp; Evaluasi Siswa</option>
+                <option value="Komisi C — Dokumentasi, Publikasi &amp; Media Sosial">Komisi C — Dokumentasi, Publikasi &amp; Media Sosial</option>
+                <option value="Komisi D — Kewirausahaan (USDAN) &amp; Atribut">Komisi D — Kewirausahaan (USDAN) &amp; Atribut</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="oprecAlasan">Motivasi Bergabung</label>
+              <textarea id="oprecAlasan" rows="3" required placeholder="Ceritakan alasan dan kontribusi yang ingin Anda berikan..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <i data-lucide="user-plus"></i>
+              Daftar Sekarang
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11. Kontak -->
+    <section id="kontak" class="section section-alt">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Hubungi Kami</span>
+          <h2 class="section-title">Kontak &amp; Sekretariat</h2>
+          <p class="section-subtitle">
+            Terhubung dengan MPK SMKN 1 Purwokerto melalui kanal resmi atau kunjungi ruang sekretariat di sekolah.
+          </p>
+        </div>
+
+        <div class="kontak-grid" id="kontakGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <div class="brand-badge">MPK</div>
+        <div>
+          <strong>MPK SMKN 1 Purwokerto</strong>
+          <p>Majelis Perwakilan Kelas — Menjaga Aspirasi, Mengawal Prestasi.</p>
+        </div>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Beranda</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#proker">Proker</a>
+        <a href="#aspirasi">Aspirasi</a>
+        <a href="#kontak">Kontak</a>
+      </div>
+      <p class="footer-copy">&copy; <span id="footerYear"></span> MPK SMKN 1 Purwokerto. Seluruh hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <h3 id="modalTitle">Detail</h3>
+        <button class="modal-close" id="modalClose" aria-label="Tutup modal">
+          <i data-lucide="x"></i>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="js/data.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
