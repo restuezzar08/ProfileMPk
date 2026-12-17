@@ -233,13 +233,19 @@
     }
 
     grid.innerHTML = filtered
-      .map((a) => {
-        const avatarContent = a.foto
-          ? `<img src="${escapeHtml(a.foto)}" alt="${escapeHtml(a.nama)}" onerror="this.parentElement.textContent='${escapeHtml(getInitials(a.nama))}'" />`
-          : escapeHtml(getInitials(a.nama));
+      .map((a, idx) => {
+        const mediaSrc = a.foto ? encodeURI(a.foto) : "";
+        const isVideo = /\.(mp4|webm|ogg|mov)$/i.test(a.foto || "");
+        let avatarContent = escapeHtml(getInitials(a.nama));
+
+        if (mediaSrc) {
+          avatarContent = isVideo
+            ? `<video src="${escapeHtml(mediaSrc)}" autoplay loop muted playsinline onerror="this.parentElement.textContent='${escapeHtml(getInitials(a.nama))}'"></video>`
+            : `<img src="${escapeHtml(mediaSrc)}" alt="${escapeHtml(a.nama)}" onerror="this.parentElement.textContent='${escapeHtml(getInitials(a.nama))}'" />`;
+        }
 
         return `
-          <article class="member-card">
+          <article class="member-card ${mediaSrc ? "has-media" : ""}" ${mediaSrc ? `data-member-index="${idx}" tabindex="0" role="button"` : ""}>
             <div class="member-avatar">${avatarContent}</div>
             <h3 class="member-name">${escapeHtml(a.nama)}</h3>
             <div class="member-role">${escapeHtml(a.jabatan)}</div>
@@ -247,6 +253,37 @@
           </article>`;
       })
       .join("");
+
+    grid.querySelectorAll("[data-member-index]").forEach((card) => {
+      const openMemberModal = () => {
+        const m = filtered[Number(card.dataset.memberIndex)];
+        if (!m || !m.foto) return;
+        const mediaSrc = encodeURI(m.foto);
+        const isVideo = /\.(mp4|webm|ogg|mov)$/i.test(m.foto);
+        const mediaHtml = isVideo
+          ? `<video src="${escapeHtml(mediaSrc)}" controls autoplay loop playsinline style="width:100%;max-height:420px;border-radius:12px;background:#0f172a;"></video>`
+          : `<img src="${escapeHtml(mediaSrc)}" alt="${escapeHtml(m.nama)}" style="width:100%;max-height:420px;object-fit:contain;border-radius:12px;" />`;
+
+        openModal(
+          m.nama,
+          `
+          <p class="berita-meta">
+            <span class="badge">${escapeHtml(m.jabatan)}</span>
+            <span>${escapeHtml(m.komisi)} &bull; ${escapeHtml(m.kelas)}</span>
+          </p>
+          ${mediaHtml}
+          `
+        );
+      };
+
+      card.addEventListener("click", openMemberModal);
+      card.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openMemberModal();
+        }
+      });
+    });
   }
 
   function statusBadgeClass(status) {
