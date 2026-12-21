@@ -19,13 +19,13 @@ window.MPK_DATA = {
         nomor: "01",
         judul: "Menyerap Aspirasi",
         deskripsi:
-          "Menjaring masukan, kritik, dan saran siswa melalui PIN MPK, Kotak Aspirasi (Kantin Gedung B, Depan Sekretariat, Gerbang Depan), Angket Aspirasi, serta Rapat Aspirasi."
+          "Menjaring masukan, kritik, dan saran siswa melalui PIN MPK (Senin, Selasa, Jumat), Kotak Aspirasi (Kantin Gedung B, Kantin Gedung D, Area Gedung E), Digital Form (DGF), dan Angket Aspirasi."
       },
       {
         nomor: "02",
         judul: "Mengawasi Organisasi",
         deskripsi:
-          "Melakukan pengawasan, pendampingan, dan inventarisasi jadwal kegiatan organisasi serta ekstrakurikuler di SMK Negeri 1 Purwokerto setiap minggu."
+          "Melakukan pengawasan, pendampingan, serta inventarisasi jadwal kegiatan organisasi dan ekstrakurikuler setiap minggu melalui Website Inventarisasi Ruangan."
       },
       {
         nomor: "03",
@@ -37,7 +37,7 @@ window.MPK_DATA = {
     pembina: [
       "Pelindung (Kepala Sekolah): Drs. Witoto",
       "Penanggungjawab (Wakabid. Kesiswaan): Sugeng Paryanto, S.Pd.",
-      "Pembina MPK: Sri Maryani, S.Pd."
+      "Pembina MPK: Sri Maryani, S.Pd., M.Pd"
     ],
     dasarHukum: [
       "UU Nomor 20 Tahun 2003 tentang Sistem Pendidikan Nasional.",
@@ -60,29 +60,29 @@ window.MPK_DATA = {
       nama: "Komisi A",
       peran: "Organisasi, Ekstrakurikuler & RPK",
       deskripsi:
-        "Mengawasi dan menjalin kerja sama dengan organisasi, ekstrakurikuler, serta kelas; mengelola Website Inventarisasi Ruangan; menyelenggarakan RPK, MPK Talks, dan Creative Class.",
-      fokus: "RPK, Inventarisasi Ruangan & Pengawasan Orges/Ekskul"
+        "Mengawasi dan menjalin kerja sama dengan organisasi, ekstrakurikuler, serta kelas; mengelola Website Inventarisasi Ruangan mingguan; menyelenggarakan RPK, Short Video edukatif, dan Kas Kesehatan Siswa bersama PMR.",
+      fokus: "RPK, Inventarisasi Ruangan & Kas Kesehatan Siswa"
     },
     {
       nama: "Komisi B",
       peran: "Aspirasi & Evaluasi Siswa",
       deskripsi:
-        "Mengelola media penyampaian aspirasi (PIN MPK, Kotak Aspirasi, Angket Aspirasi), menyelenggarakan Rapat Aspirasi bersama pemangku kebijakan sekolah, serta Rapat Evaluasi.",
+        "Mengelola media penyampaian aspirasi (PIN MPK, Kotak Aspirasi, Digital Form/DGF, dan Angket Aspirasi), serta menyelenggarakan Rapat Aspirasi 1 & 2 bersama pemangku kebijakan sekolah.",
       fokus: "Penyerapan Aspirasi & Rapat Aspirasi Sekolah"
     },
     {
       nama: "Komisi C",
       peran: "Dokumentasi, Publikasi & Media Sosial",
       deskripsi:
-        "Mendokumentasikan kegiatan (foto/video), mengelola arsip digital organisasi di Google Drive, membuat konten edukatif, dan memegang akun media sosial resmi MPK.",
-      fokus: "Dokumentasi, Publikasi & Konten Edukatif"
+        "Mendokumentasikan kegiatan, mengelola arsip Google Drive, membuat Poster Boom (Posbum), Live On bersama Comlite Jurnalistik (@mpkcomlite.0n), serta desain Maskot Aspirasi (Nirmala dan Satya).",
+      fokus: "Poster Boom, Live On, Maskot & Dokumentasi"
     },
     {
       nama: "Komisi D",
       peran: "Kewirausahaan & Atribut",
       deskripsi:
-        "Melaksanakan kegiatan Usaha Dana (USDAN) JAMPEKA dan Bazar Ramadhan, serta mengatur pengadaan atribut resmi MPK (Blazer, PDH, Lanyard, Co Card, Name Tag, dan Pin).",
-      fokus: "USDAN JAMPEKA, Bazar & Atribut Resmi MPK"
+        "Melaksanakan Usaha Dana (USDAN) JAMPEKA, Bazar Ramadhan, serta pengadaan atribut resmi MPK (Blazer, Vest, Pin MPK, Lanyard, Co Card, dan Name Tag).",
+      fokus: "USDAN JAMPEKA, Bazar Ramadhan & Atribut Resmi"
     }
   ],
 
@@ -312,167 +312,211 @@ window.MPK_DATA = {
       judul: "Sidang Pleno Penetapan TAP MPK",
       komisi: "Ketua MPK & Seluruh Komisi",
       status: "Terlaksana",
-      jadwal: "13 Januari 2025",
+      jadwal: "21 November 2025",
+      foto: "asset/2025-2026/kegiatan/SIDANG PLENO.JPG",
       deskripsi:
-        "Penetapan dokumen Tata Peraturan (TAP) MPK sebagai landasan hukum dan pedoman kerja organisasi bersama perwakilan kelas X dan XI."
+        "Forum pembahasan dan penetapan Tata Peraturan (TAP) MPK bersama perwakilan kelas X dan XI di Ruang Workshop sebagai pedoman kerja organisasi."
     },
     {
-      judul: "Rapat Perwakilan Kelas (RPK)",
-      komisi: "Komisi A & Komisi B",
-      status: "Terlaksana",
-      jadwal: "Januari, Februari & Juni",
-      deskripsi:
-        "Forum diskusi perwakilan kelas X, XI, dan XII membahas TAP MPK, pendanaan UKS, sosialisasi Angket Aspirasi, dan Creative Class."
-    },
-    {
-      judul: "Website Inventarisasi Ruangan Orges & Ekskul",
+      judul: "Sosialisasi Website & Inventarisasi Ekstrakurikuler",
       komisi: "Komisi A",
       status: "Berjalan",
-      jadwal: "Mingguan (Serah Terima 31 Juli 2025)",
+      jadwal: "30 Oktober 2025 & Rutin Mingguan",
+      foto: "asset/2025-2026/kegiatan/SOSIALISASI WEBSITE.jpg",
       deskripsi:
-        "Sistem pemesanan dan pendataan ruang organisasi/ekstrakurikuler hasil kolaborasi dengan XII PPLG 2 untuk mencegah bentrok jadwal ruangan."
+        "Sosialisasi tahunan Website Inventarisasi Ruangan kepada ketua orges/ekskul serta pemantauan jadwal pemakaian ruang setiap minggu guna mencegah bentrok ruangan."
     },
     {
-      judul: "Rapat Aspirasi & Media Aspirasi",
+      judul: "Rapat Perwakilan Kelas 1 (RPK 1)",
+      komisi: "Komisi A & Komisi B",
+      status: "Terlaksana",
+      jadwal: "23 Januari 2026",
+      foto: "asset/2025-2026/kegiatan/RPK 1.JPG",
+      deskripsi:
+        "Sosialisasi alur aspirasi, penggunaan PIN MPK, Kotak Aspirasi, Digital Form (DGF), dan Kas Kesehatan Siswa bersama perwakilan kelas X dan XI di Ruang Workshop."
+    },
+    {
+      judul: "Rapat Aspirasi 1",
       komisi: "Komisi B",
       status: "Terlaksana",
-      jadwal: "22 Agustus 2025",
+      jadwal: "8 Mei 2026",
+      foto: "asset/2025-2026/kegiatan/RAPAT ASPIRASI 1.JPG",
       deskripsi:
-        "Penjaringan aspirasi melalui PIN MPK, Kotak Aspirasi (Kantin Gedung B, Depan Sekretariat, Gerbang Depan), dan Angket Aspirasi hingga Rapat Aspirasi bersama pimpinan sekolah."
+        "Pemaparan hasil penjaringan aspirasi siswa dari Digital Form (DGF), Kotak Aspirasi, dan PIN MPK bersama jajaran Wakabid, Pembina, OSIS, dan perwakilan kelas X dan XI."
     },
     {
-      judul: "Creative Class (Short Movie Zero Sampah)",
-      komisi: "Komisi A & Komisi C",
+      judul: "Rapat Aspirasi 2",
+      komisi: "Komisi B",
       status: "Terlaksana",
-      jadwal: "22 Agustus 2025",
+      jadwal: "26 Agustus 2026",
+      foto: "asset/2025-2026/kegiatan/RAPAT ASPIRASI 2.JPG",
       deskripsi:
-        "Lomba video pendek antarkelas bertema Zero Sampah sebagai pengganti Podcast YouTube untuk mengedukasi pengurangan sampah plastik."
+        "Pembahasan terfokus aspirasi siswa dari Angket Aspirasi bersama Kepala Sekolah, Wakabid, Kasubag TU, Ketua P2K, Pembina, OSIS, dan perwakilan kelas X, XI, dan XII."
     },
     {
-      judul: "Usaha Dana (USDAN) JAMPEKA & Bazar Ramadhan",
-      komisi: "Komisi D",
-      status: "Terlaksana",
-      jadwal: "Rutin & 23 Maret 2025",
-      deskripsi:
-        "Kewirausahaan jajanan MPK (JAMPEKA) sebanyak 8 periode serta Bazar Ramadhan di depan Masjid Jenderal Besar Sudirman."
-    },
-    {
-      judul: "Pengadaan Atribut Resmi MPK",
-      komisi: "Komisi D",
-      status: "Terlaksana",
-      jadwal: "November 2024 – Maret 2025",
-      deskripsi:
-        "Pembuatan Blazer organisasi, Name Tag, Pin MPK, PDH, serta Lanyard & Co Card sebagai identitas resmi pengurus."
-    },
-    {
-      judul: "Study Tiru MPK–OSIS Antarsekolah",
+      judul: "Studi Tiru dengan SMA Negeri 1 Padamara",
       komisi: "Ketua MPK",
       status: "Terlaksana",
-      jadwal: "Januari & 29 April 2025",
+      jadwal: "12 Februari 2026",
+      foto: "asset/2025-2026/kegiatan/STUDY TIRU.jpg",
       deskripsi:
-        "Kunjungan dan pertukaran wawasan tata kelola organisasi bersama MPK–OSIS SMKN 1 Bawang dan SMKN 1 Banyumas."
+        "Pertukaran pengalaman, wawasan sistem kerja, dan pengelolaan organisasi siswa bersama MPK SMA Negeri 1 Padamara."
     },
     {
-      judul: "DEMOS, Oprec, Seleksi, Pilka, Diklatsar & LDK",
-      komisi: "Pengurus MPK",
+      judul: "Poster Boom (Posbum) & Live On",
+      komisi: "Komisi C",
       status: "Terlaksana",
-      jadwal: "Juli – Oktober 2025",
+      jadwal: "Nov 2025 – Sep 2026 (10 Poster & 2 Periode Live On)",
+      foto: "",
       deskripsi:
-        "Rangkaian regenerasi pengurus mulai dari Demo Organisasi, Open Recruitment, Seleksi CMPK, Pilketos, Pemilihan Ketua MPK (PILKA), Diklatsar, Reorganisasi, hingga LDK."
+        "Publikasi infografis edukatif berkala (Poster Boom), konten video podcast menfess bersama Comlite Jurnalistik (@mpkcomlite.0n), serta desain Maskot Aspirasi Nirmala dan Satya."
     },
     {
-      judul: "Rapat Evaluasi Aspirasi",
-      komisi: "Komisi B",
-      status: "Terjadwal",
-      jadwal: "Prioritas Periode Berikutnya",
+      judul: "USDAN JAMPEKA, Bazar Ramadhan & Atribut MPK",
+      komisi: "Komisi D",
+      status: "Terlaksana",
+      jadwal: "11x USDAN & 21, 28 Februari 2026",
+      foto: "",
       deskripsi:
-        "Monitoring lanjutan atas realisasi tindak lanjut hasil Rapat Aspirasi dari pemangku kebijakan sekolah."
+        "Kewirausahaan JAMPEKA (11 kali), Bazar Ramadhan di Masjid Jenderal Besar Soedirman & Menara Teratai, serta pengadaan Blazer, Vest, Pin, Lanyard & Name Tag."
+    },
+    {
+      judul: "Buka Bersama MPK & Berbagi",
+      komisi: "Ketua MPK",
+      status: "Terlaksana",
+      jadwal: "6 Maret 2026",
+      foto: "asset/2025-2026/kegiatan/BUKBER.jpg",
+      deskripsi:
+        "Kegiatan silaturahmi dan berbagi bersama Alumni MPK OSIS serta Pengurus MPK OSIS di The Hil Resto."
+    },
+    {
+      judul: "Kas Kesehatan Siswa & Short Video Edukasi",
+      komisi: "Komisi A",
+      status: "Terlaksana",
+      jadwal: "11 Februari & 1 April – 11 Mei 2026",
+      foto: "",
+      deskripsi:
+        "Pembuatan video edukasi penampilan rapi di sekolah (pengganti Short Movie) serta penghimpunan Kas Kesehatan Siswa bersama PMR untuk perlengkapan P3K dan obat UKS."
+    },
+    {
+      judul: "Demos, Oprec, Seleksi, Diklatsar, Pilka & LDK",
+      komisi: "Ketua MPK & Pengurus",
+      status: "Terlaksana",
+      jadwal: "Juli – Oktober 2026",
+      foto: "asset/2025-2026/kegiatan/PEMILIHAN KETUA MPK.jpg",
+      deskripsi:
+        "Regenerasi pengurus mulai dari Demos & Oprec (16 Juli), Seleksi CMPK & PILKA, Reorganisasi (25 Ags), Orasi (4 Sep), Diklatsar (5 Sep), PILKA (11 Sep), LDK (25 Sep), hingga Sertijab (1 Okt)."
+    },
+    {
+      judul: "Rekreasi & Pengakraban MPK (Bumi Bambu)",
+      komisi: "Seluruh Pengurus MPK",
+      status: "Terlaksana",
+      jadwal: "Dokumentasi Kegiatan",
+      foto: "asset/2025-2026/kegiatan/REKREASI BUMI BAMBU.jpg",
+      deskripsi:
+        "Kegiatan rekreasi dan kebersamaan pengurus MPK di Bumi Bambu untuk memperkuat solidaritas dan kekompakan tim."
     }
   ],
 
   kalender: [
     {
-      tanggal: "13 Januari",
-      judul: "Sidang Pleno Penetapan TAP MPK",
-      deskripsi: "Pengesahan Tata Peraturan MPK di Ruang Workshop bersama perwakilan kelas X dan XI.",
+      tanggal: "1 Okt & 30 Okt 2025",
+      judul: "Sertijab & Sosialisasi Web Inventarisasi",
+      deskripsi: "Serah terima jabatan & harta benda MPK dilanjutkan sosialisasi Website Inventarisasi Ruangan kepada ketua orges/ekskul.",
+      kategori: "Administrasi"
+    },
+    {
+      tanggal: "16–21 Nov 2025",
+      judul: "Atribut Resmi & Sidang Pleno TAP MPK",
+      deskripsi: "Pengadaan Pin, Blazer, dan Name Tag MPK serta Sidang Pleno Penetapan TAP MPK di Ruang Workshop.",
       kategori: "Sidang"
     },
     {
-      tanggal: "14 Februari",
-      judul: "Rapat Perwakilan Kelas (RPK)",
-      deskripsi: "Musyawarah perwakilan kelas terkait Kas Kesehatan UKS dan sosialisasi alur aspirasi.",
+      tanggal: "19 Des 2025",
+      judul: "Foto Kepengurusan Resmi MPK",
+      deskripsi: "Pemotretan dokumentasi resmi seluruh pengurus MPK di MARA Studio.",
+      kategori: "Dokumentasi"
+    },
+    {
+      tanggal: "23 Jan 2026",
+      judul: "Rapat Perwakilan Kelas 1 (RPK 1)",
+      deskripsi: "Sosialisasi Aspirasi, PIN MPK, Kotak Aspirasi, Digital Form (DGF), dan Kas Kesehatan Siswa.",
       kategori: "RPK"
     },
     {
-      tanggal: "20 & 23 Maret",
-      judul: "Buka Bersama MPK & Bazar Ramadhan",
-      deskripsi: "Kegiatan sosial MPK dan berbagi di Godog Ijo serta Bazar Ramadhan di depan Masjid Jenderal Besar Sudirman.",
-      kategori: "Sosial"
-    },
-    {
-      tanggal: "29 April",
-      judul: "Study Tiru MPK–OSIS SMKN 1 Banyumas",
-      deskripsi: "Forum berbagi program kerja dan sistem kerja organisasi antarsekolah.",
+      tanggal: "12–28 Feb 2026",
+      judul: "Studi Tiru SMAN 1 Padamara & Bazar Ramadhan",
+      deskripsi: "Studi Tiru antarsekolah (12 Feb) dan Bazar Ramadhan di Masjid Jenderal Besar Soedirman (21 Feb) & Menara Teratai (28 Feb).",
       kategori: "Kolaborasi"
     },
     {
-      tanggal: "31 Juli",
-      judul: "Sosialisasi & Serah Terima Web Inventarisasi",
-      deskripsi: "Peluncuran sistem pemesanan ruang ekstrakurikuler bersama Pembina, XII PPLG 2, dan ketua orges/ekskul.",
-      kategori: "Inovasi"
+      tanggal: "6 Mar 2026",
+      judul: "Buka Bersama MPK dan Berbagi",
+      deskripsi: "Silaturahmi dan buka bersama Pengurus MPK OSIS serta Alumni di The Hil Resto.",
+      kategori: "Sosial"
     },
     {
-      tanggal: "22 Agustus",
-      judul: "Rapat Aspirasi & Pengumuman Creative Class",
-      deskripsi: "Pemaparan rekapitulasi aspirasi siswa bersama jajaran Wakabid sekolah dan pengumuman lomba Zero Sampah.",
+      tanggal: "8 Mei & 26 Ags 2026",
+      judul: "Rapat Aspirasi 1 & Rapat Aspirasi 2",
+      deskripsi: "Pemaparan hasil penjaringan aspirasi siswa (DGF, Kotak Aspirasi, PIN MPK, Angket) kepada pimpinan sekolah.",
       kategori: "Aspirasi"
     },
     {
-      tanggal: "13 – 25 September",
-      judul: "Diklatsar, Pilketos & Pemilihan Ketua MPK (PILKA)",
-      deskripsi: "Pendidikan dan latihan dasar serta pemungutan suara pemilihan Ketua OSIS dan Ketua MPK.",
+      tanggal: "16 Jul – 13 Ags 2026",
+      judul: "Demos, Open Recruitment & Seleksi CMPK",
+      deskripsi: "Pengenalan organisasi (16 Jul), Technical Meeting (27 Jul), dan Seleksi CMPK Tahap I–III.",
       kategori: "Regenerasi"
     },
     {
-      tanggal: "4 – 20 Oktober",
-      judul: "Reorganisasi, LDK & Serah Terima Jabatan",
-      deskripsi: "Pelantikan pengurus baru, Latihan Dasar Kepemimpinan, dan serah terima harta benda MPK.",
+      tanggal: "25 Ags – 11 Sep 2026",
+      judul: "Reorganisasi, Orasi, Diklatsar & Pemilihan Ketua MPK",
+      deskripsi: "Reorganisasi (25 Ags), Orasi PILKA (4 Sep), Diklatsar MPK OSIS (5 Sep), dan Pemilihan Ketua MPK (11 Sep).",
+      kategori: "Regenerasi"
+    },
+    {
+      tanggal: "25 Sep – 1 Okt 2026",
+      judul: "LDK, Sidang LPJ OSIS & Serah Terima Harta Benda",
+      deskripsi: "Latihan Dasar Kepemimpinan (25 Sep), Sidang LPJ OSIS (30 Sep), dan Sertijab Harta Benda MPK (1 Okt).",
       kategori: "Regenerasi"
     }
   ],
 
   berita: [
     {
-      judul: "MPK Luncurkan Website Inventarisasi Ruangan Organisasi & Ekskul",
-      tanggal: "31 Juli",
-      kategori: "Inovasi",
-      ringkasan:
-        "Kolaborasi Komisi A MPK dan siswa XII PPLG 2 menghadirkan sistem pemesanan ruangan daring agar jadwal kegiatan antarorganisasi tidak bentrok.",
-      isi: "Setelah diresmikan pada 22 Mei 2025, Website Inventarisasi Ruangan resmi diserahterimakan pada 31 Juli 2025 di Ruang Workshop SMKN 1 Purwokerto. Ketua organisasi dan ekstrakurikuler kini melaporkan penggunaan ruangan secara rutin setiap minggu."
-    },
-    {
-      judul: "Rapat Aspirasi 2025 & Pengumuman Creative Class Zero Sampah",
-      tanggal: "22 Agustus",
+      judul: "MPK Gelar Rapat Aspirasi 1 & 2 Bersama Kepala Sekolah & Wakabid",
+      tanggal: "8 Mei & 26 Agustus 2026",
       kategori: "Aspirasi",
+      foto: "asset/2025-2026/kegiatan/RAPAT ASPIRASI 1.JPG",
       ringkasan:
-        "Seluruh perwakilan kelas X, XI, dan XII berdialog langsung dengan jajaran Wakabid Kurikulum, Kesiswaan, Humas, Sarpras, dan Tata Usaha.",
-      isi: "Komisi B memaparkan hasil penjaringan aspirasi siswa dari PIN MPK, Kotak Aspirasi, dan Angket Aspirasi untuk mendapat tanggapan langsung dari pihak sekolah. Acara juga dirangkaikan dengan penyerahan hadiah lomba video pendek Creative Class bertema Zero Sampah."
+        "Komisi B memaparkan aspirasi siswa dari PIN MPK, Kotak Aspirasi, Digital Form (DGF), dan Angket Aspirasi untuk mendapat tanggapan langsung pihak sekolah.",
+      isi: "Rapat Aspirasi 1 (8 Mei 2026) dan Rapat Aspirasi 2 (26 Agustus 2026) dihadiri Kepala Sekolah, jajaran Wakabid, Kasubag TU, Ketua P2K, Pembina, OSIS, dan seluruh perwakilan kelas X, XI, XII untuk membahas serta menindaklanjuti kebutuhan siswa."
     },
     {
-      judul: "Restu Ezzar Raditya Terpilih sebagai Ketua Umum MPK melalui PILKA",
-      tanggal: "25 September",
-      kategori: "Regenerasi",
+      judul: "Sosialisasi Website Inventarisasi & Rapat Perwakilan Kelas (RPK 1)",
+      tanggal: "30 Okt 2025 & 23 Jan 2026",
+      kategori: "Inovasi",
+      foto: "asset/2025-2026/kegiatan/SOSIALISASI WEBSITE.jpg",
       ringkasan:
-        "Pemilihan Ketua MPK (PILKA) berlangsung tertib dengan 67 suara dari perwakilan kelas, OSIS, dan guru.",
-      isi: "Dari empat kandidat calon Ketua MPK, Restu Ezzar Raditya (XI PPLG 2) memperoleh suara terbanyak dan resmi melanjutkan estafet kepemimpinan MPK SMKN 1 Purwokerto melalui rangkaian Reorganisasi, LDK, dan Serah Terima Jabatan."
+        "Komisi A memantau penggunaan ruang ekstrakurikuler tiap minggu lewat Website Inventarisasi dan menyosialisasikan alur aspirasi di RPK 1.",
+      isi: "Melalui Sosialisasi Website Inventarisasi (30 Oktober 2025) dan RPK 1 (23 Januari 2026), seluruh ketua organisasi/ekstrakurikuler dan perwakilan kelas mendapatkan panduan terpadu pemesanan ruangan serta penyampaian aspirasi."
     },
     {
-      judul: "Study Tiru MPK–OSIS Bersama SMKN 1 Bawang & SMKN 1 Banyumas",
-      tanggal: "29 April",
+      judul: "Studi Tiru SMA Negeri 1 Padamara & Bazar Ramadhan MPK",
+      tanggal: "12 – 28 Februari 2026",
       kategori: "Kolaborasi",
+      foto: "asset/2025-2026/kegiatan/STUDY TIRU.jpg",
       ringkasan:
-        "Pengurus MPK dan OSIS bertukar gagasan mengenai tata kelola organisasi, pengawasan, serta inovasi program kerja siswa.",
-      isi: "Kegiatan Study Tiru dengan MPK–OSIS SMKN 1 Bawang dan SMKN 1 Banyumas memperkuat jejaring antarorganisasi siswa sekaligus melahirkan ide-ide baru untuk peningkatan kualitas program kerja MPK."
+        "Pengurus MPK bertukar gagasan organisasi bersama SMA Negeri 1 Padamara serta menggelar Bazar Ramadhan di dua titik publik Purwokerto.",
+      isi: "Studi Tiru pada 12 Februari 2026 memperluas wawasan tata kelola organisasi, dilanjutkan Bazar Ramadhan Komisi D pada 21 Februari di Masjid Jenderal Besar Soedirman dan 28 Februari di Kawasan Menara Teratai."
+    },
+    {
+      judul: "Rangkaian Regenerasi: Diklatsar, Pemilihan Ketua MPK & Sertijab",
+      tanggal: "September – Oktober 2026",
+      kategori: "Regenerasi",
+      foto: "asset/2025-2026/kegiatan/PEMILIHAN KETUA MPK.jpg",
+      ringkasan:
+        "Dari 34 kegiatan terencana, 29 program kerja MPK terlaksana hingga proses Diklatsar, Orasi, PILKA, LDK, dan Serah Terima Harta Benda.",
+      isi: "Proses regenerasi kepemimpinan MPK SMKN 1 Purwokerto berjalan demokratis melalui Seleksi CMPK, Reorganisasi (25 Agustus), Orasi PILKA (4 September), Diklatsar (5 September), Pemilihan Ketua MPK (11 September), LDK (25 September), hingga Serah Terima Harta Benda (1 Oktober 2026)."
     }
   ],
 
@@ -481,37 +525,73 @@ window.MPK_DATA = {
       judul: "Sidang Pleno Penetapan TAP MPK",
       tipe: "Foto",
       keterangan: "Pembahasan Tata Peraturan MPK bersama perwakilan kelas X & XI",
-      src: ""
+      src: "asset/2025-2026/kegiatan/SIDANG PLENO.JPG"
     },
     {
-      judul: "Rapat Aspirasi 2025",
+      judul: "Rapat Perwakilan Kelas (RPK)",
       tipe: "Foto",
-      keterangan: "Dialog terbuka siswa dengan pimpinan sekolah di Ruang Workshop",
-      src: ""
+      keterangan: "Forum musyawarah perwakilan kelas X, XI, dan XII",
+      src: "asset/2025-2026/kegiatan/RPK 1.JPG"
     },
     {
-      judul: "Sosialisasi Web Inventarisasi Ruangan",
+      judul: "Sosialisasi Website Inventarisasi Ruangan",
       tipe: "Foto",
-      keterangan: "Implementasi sistem pemesanan ruang ekstrakurikuler",
-      src: ""
+      keterangan: "Implementasi sistem pemesanan ruang organisasi & ekstrakurikuler",
+      src: "asset/2025-2026/kegiatan/SOSIALISASI WEBSITE.jpg"
     },
     {
       judul: "Study Tiru MPK–OSIS",
       tipe: "Foto",
-      keterangan: "Pertukaran wawasan dengan SMKN 1 Bawang & SMKN 1 Banyumas",
-      src: ""
+      keterangan: "Pertukaran wawasan tata kelola organisasi antarsekolah",
+      src: "asset/2025-2026/kegiatan/STUDY TIRU.jpg"
     },
     {
-      judul: "Diklatsar & LDK MPK–OSIS",
+      judul: "Buka Bersama MPK & Berbagi",
       tipe: "Foto",
-      keterangan: "Pembinaan kedisiplinan dan kepemimpinan calon pengurus",
-      src: ""
+      keterangan: "Kebersamaan pengurus, pembina, dan alumni MPK di bulan Ramadhan",
+      src: "asset/2025-2026/kegiatan/BUKBER.jpg"
     },
     {
-      judul: "Short Movie Creative Class Zero Sampah",
-      tipe: "Video",
-      keterangan: "Karya film pendek edukatif lingkungan antarkelas",
-      src: ""
+      judul: "Rapat Aspirasi — Pemaparan",
+      tipe: "Foto",
+      keterangan: "Penyampaian rekapitulasi aspirasi siswa kepada pemangku kebijakan sekolah",
+      src: "asset/2025-2026/kegiatan/RAPAT ASPIRASI 1.JPG"
+    },
+    {
+      judul: "Rapat Aspirasi — Dialog Terbuka",
+      tipe: "Foto",
+      keterangan: "Sesi diskusi dan tanggapan langsung bersama perwakilan kelas",
+      src: "asset/2025-2026/kegiatan/RAPAT ASPIRASI 2.JPG"
+    },
+    {
+      judul: "Diklatsar MPK–OSIS",
+      tipe: "Foto",
+      keterangan: "Pendidikan dan latihan dasar kedisiplinan serta kepemimpinan",
+      src: "asset/2025-2026/kegiatan/DIKLAT.jpg"
+    },
+    {
+      judul: "Pemilihan Ketua MPK (PILKA)",
+      tipe: "Foto",
+      keterangan: "Pesta demokrasi pemilihan Ketua Umum MPK SMKN 1 Purwokerto",
+      src: "asset/2025-2026/kegiatan/PEMILIHAN KETUA MPK.jpg"
+    },
+    {
+      judul: "Re-Organisasi Pengurus MPK",
+      tipe: "Foto",
+      keterangan: "Pengukuhan dan penyerahan estafet kepengurusan MPK baru",
+      src: "asset/2025-2026/kegiatan/REOR.jpg"
+    },
+    {
+      judul: "Serah Terima Harta Benda MPK",
+      tipe: "Foto",
+      keterangan: "Penyerahan inventaris resmi organisasi kepada pengurus baru",
+      src: "asset/2025-2026/kegiatan/SERAH TERIMA HARTA BENDA.jpg"
+    },
+    {
+      judul: "Rekreasi & Makrab Bumi Bambu",
+      tipe: "Foto",
+      keterangan: "Kegiatan pengakraban dan kebersamaan pengurus MPK di Bumi Bambu",
+      src: "asset/2025-2026/kegiatan/REKREASI BUMI BAMBU.jpg"
     }
   ],
 
@@ -566,12 +646,12 @@ window.MPK_DATA = {
     {
       ikon: "instagram",
       judul: "Media Sosial Resmi",
-      isi: "IG: @mpksmecone • TikTok: @mpk_smknegeri1purwokerto • YT: mpksmecone2095"
+      isi: "IG: @mpksmecone • @mpkcomlite.0n • TikTok: @mpk_smknegeri1purwokerto • YT: mpksmecone2095"
     },
     {
       ikon: "inbox",
       judul: "Kanal Kotak Aspirasi",
-      isi: "Kantin Gedung B, Depan Sekretariat MPK/OSIS, Gerbang Depan Sekolah, dan PIN MPK"
+      isi: "Kantin Gedung B, Kantin Gedung D, Area Gedung E, PIN MPK (Senin, Selasa, Jumat), DGF & Angket"
     }
   ]
 };

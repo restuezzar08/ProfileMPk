@@ -317,11 +317,17 @@
     const filtered = data.proker.filter(
       (p) => activeProkerStatus === "Semua" || p.status === activeProkerStatus
     );
-    document.getElementById("prokerGrid").innerHTML = filtered
+    const grid = document.getElementById("prokerGrid");
+    grid.innerHTML = filtered
       .map(
-        (p) => `
+        (p, idx) => `
         <article class="card proker-card">
           <div>
+            ${
+              p.foto
+                ? `<div class="card-media"><img src="${escapeHtml(encodeURI(p.foto))}" alt="${escapeHtml(p.judul)}" loading="lazy" /></div>`
+                : ""
+            }
             <div class="proker-top">
               <span class="proker-komisi">${escapeHtml(p.komisi)}</span>
               <span class="badge ${statusBadgeClass(p.status)}">${escapeHtml(p.status)}</span>
@@ -331,10 +337,37 @@
           </div>
           <div class="proker-footer">
             <span>Jadwal: ${escapeHtml(p.jadwal)}</span>
+            ${
+              p.foto
+                ? `<button class="btn-link" type="button" data-proker-index="${idx}">Lihat Foto</button>`
+                : ""
+            }
           </div>
         </article>`
       )
       .join("");
+
+    grid.querySelectorAll("[data-proker-index]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const p = filtered[Number(btn.dataset.prokerIndex)];
+        if (!p) return;
+        openModal(
+          p.judul,
+          `
+          <p class="berita-meta">
+            <span class="badge ${statusBadgeClass(p.status)}">${escapeHtml(p.status)}</span>
+            <span>${escapeHtml(p.komisi)} &bull; ${escapeHtml(p.jadwal)}</span>
+          </p>
+          ${
+            p.foto
+              ? `<img src="${escapeHtml(encodeURI(p.foto))}" alt="${escapeHtml(p.judul)}" style="width:100%;max-height:380px;object-fit:cover;border-radius:10px;margin-bottom:1rem;" />`
+              : ""
+          }
+          <p>${escapeHtml(p.deskripsi)}</p>
+          `
+        );
+      });
+    });
   }
 
   function renderKalender() {
@@ -360,6 +393,11 @@
         (b, idx) => `
         <article class="card berita-card">
           <div>
+            ${
+              b.foto
+                ? `<div class="card-media"><img src="${escapeHtml(encodeURI(b.foto))}" alt="${escapeHtml(b.judul)}" loading="lazy" /></div>`
+                : ""
+            }
             <div class="berita-meta">
               <span class="badge">${escapeHtml(b.kategori)}</span>
               <span>${escapeHtml(b.tanggal)}</span>
@@ -384,6 +422,11 @@
             <span class="badge">${escapeHtml(b.kategori)}</span>
             <span>${escapeHtml(b.tanggal)}</span>
           </p>
+          ${
+            b.foto
+              ? `<img src="${escapeHtml(encodeURI(b.foto))}" alt="${escapeHtml(b.judul)}" style="width:100%;max-height:380px;object-fit:cover;border-radius:10px;margin-bottom:1rem;" />`
+              : ""
+          }
           <p>${escapeHtml(b.isi)}</p>
           `
         );
@@ -424,7 +467,7 @@
           <div class="galeri-thumb">
             ${
               g.src
-                ? `<img src="${escapeHtml(g.src)}" alt="${escapeHtml(g.judul)}" />`
+                ? `<img src="${escapeHtml(encodeURI(g.src))}" alt="${escapeHtml(g.judul)}" loading="lazy" />`
                 : `<i data-lucide="${g.tipe === "Video" ? "play-circle" : "image"}"></i>`
             }
             <span class="galeri-type">${escapeHtml(g.tipe)}</span>
@@ -447,7 +490,7 @@
           <p>${escapeHtml(g.keterangan)}</p>
           ${
             g.src
-              ? `<img src="${escapeHtml(g.src)}" alt="${escapeHtml(g.judul)}" style="border-radius:10px;width:100%;" />`
+              ? `<img src="${escapeHtml(encodeURI(g.src))}" alt="${escapeHtml(g.judul)}" style="border-radius:10px;width:100%;" />`
               : `<div class="empty-state">Dokumentasi siap ditampilkan setelah file media ditambahkan ke folder <code>foto/</code>.</div>`
           }
           `
